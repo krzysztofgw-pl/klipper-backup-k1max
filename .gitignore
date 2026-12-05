@@ -4,6 +4,7 @@ secrets.conf
 *.tmp
 printer-[0-9]*_[0-9]*.cfg
 config_backup-git.bak
+printer.cfg.bak
 *.bkp
 *.csv
 *.zip
